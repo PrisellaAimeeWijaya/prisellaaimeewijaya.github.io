@@ -53,6 +53,7 @@
             }
 
             #menuButton {
+                color: steelblue;
                 position: fixed;
                 top: 10px;
                 left: 10px;
@@ -71,7 +72,7 @@
             }
 
             body {
-                margin-left: 150px;
+                margin-left: 0;
             }
 
             /* on phones, put the links on top instead */
@@ -96,6 +97,13 @@
 
     <body>
         <button id="menuButton">=</button>
+
+        <nav class="sidebar">
+            <a href="#about">About Me</a>
+            <a href="#interests">Interests</a>
+            <a href="#projects">Projects</a>
+        </nav>
+
         <h1> Welcome! </h1>
         <h2 id="about"> About Me: </h2>
         <p> My name is Prisella Aimee Wijaya </p>
@@ -138,9 +146,4 @@
         </script>
     </body>
 
-    <nav class="sidebar">
-        <a href="#about">About Me</a>
-        <a href="#interests">Interests</a>
-        <a href="#projects">Projects</a>
-    </nav>
 </html>
