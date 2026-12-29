@@ -32,6 +32,7 @@
                 border-radius: 5px;
                 cursor: pointer;
             }
+
             .sidebar {
                 position: fixed;
                 top: 0;
@@ -50,6 +51,25 @@
             .sidebar a:hover {
                 background-color: steelblue;
             }
+
+            #menuButton {
+                position: fixed;
+                top: 10px;
+                left: 10px;
+                z-index: 10px; /* keeps it on top of the sidebar */
+            }
+
+            .sidebar {
+                padding-top: 60px;
+            }
+
+            body.closed .sidebar {
+                display: none;
+            }
+            body.closed {
+                margin-left: 0;
+            }
+
             body {
                 margin-left: 150px;
             }
@@ -75,6 +95,7 @@
     </head>
 
     <body>
+        <button id="menuButton">=</button>
         <h1> Welcome! </h1>
         <h2 id="about"> About Me: </h2>
         <p> My name is Prisella Aimee Wijaya </p>
@@ -107,6 +128,12 @@
                 } else {
                     button.textContent = 'Close My Portfolio';
                 }
+            });
+
+            const menuButton = document.getElementById('menuButton');
+
+            menuButton.addEventListener('click', () => {
+                document.body.classList.toggle('closed');
             });
         </script>
     </body>
