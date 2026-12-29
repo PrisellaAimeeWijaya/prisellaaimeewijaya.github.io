@@ -52,14 +52,6 @@
                 background-color: steelblue;
             }
 
-            #menuButton {
-                color: steelblue;
-                position: fixed;
-                top: 10px;
-                left: 10px;
-                z-index: 10px; /* keeps it on top of the sidebar */
-            }
-
             .sidebar {
                 padding-top: 60px;
             }
@@ -92,6 +84,14 @@
                 height: auto;
                 border-radius: 8px;
             }
+
+            #menuButton {
+                color: steelblue;
+                position: fixed;
+                top: 10px;
+                left: 10px;
+                z-index: 10px; /* keeps it on top of the sidebar */
+            }
         </style>
     </head>
 
@@ -117,7 +117,9 @@
                 <li> Traveling </li>
             </ul>
         </div>
+
         <button id="portofolioButton"> View My Portfolio </button>
+
         <div class="card" id="portfolio" hidden>
             <h2> My Projects: </h2>
             <p> Coming Soon! Under Construction </p>
