@@ -5,7 +5,7 @@
         <style> 
             body {
                 background-color: lightblue;
-                font-family: Georgia, montserrat, sans-serif;
+                font-family: Georgia, sans-serif;
                 text-align: center;
                 padding : 50px;
             }
@@ -22,6 +22,12 @@
                 margin: 20px;
                 border-radius: 10px;
                 box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+            #portfolio {
+                background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('stressed_pingu.jpg');
+                background-size: cover;
+                background-position: center;
+                min-height: 250px;
             }
 
             button {
@@ -40,7 +46,8 @@
                 width: 150px;
                 height: 100%;
                 background-color: darkblue;
-                padding-top: 30px
+                padding-top: 30px;
+                padding-top: 60px;
             }
             .sidebar a {
                 display: block;
@@ -50,10 +57,6 @@
             }
             .sidebar a:hover {
                 background-color: steelblue;
-            }
-
-            .sidebar {
-                padding-top: 60px;
             }
 
             body.closed .sidebar {
@@ -74,7 +77,6 @@
                     position: static;
                     width: auto;
                     height: auto;
-                    padding-top: 0;
                 }
                 body {
                     margin-left: 0;
@@ -85,9 +87,13 @@
                 height: auto;
                 border-radius: 8px;
             }
+            .faded {
+                opacity: 0.3;
+            }
 
             #menuButton {
-                color: steelblue;
+                color: white;
+                background-color: steelblue;
                 position: fixed;
                 top: 10px;
                 left: 10px;
@@ -102,7 +108,7 @@
         <nav class="sidebar">
             <a href="#about">About Me</a>
             <a href="#interests">Interests</a>
-            <a href="#projects">Projects</a>
+            <a href="#portofolioButton">Projects</a>
         </nav>
 
         <h1> Welcome! </h1>
@@ -110,14 +116,14 @@
         <p> My name is Prisella Aimee Wijaya </p>
         <p> I am a 3rd year Biomedical Engineering Student! </p>
         <div class="card">
-            <h2 id="Interests"> My Interests: </h2>
+            <h2 id="interests"> My Interests: </h2>
             <ul>
                 <li> Biomedical Engineering </li>
                 <li> Programming </li>
                 <li> Music </li>
                 <li> Traveling </li>
             </ul>
-            <img src="stressed_mouse.jpg" alt="Nothing">
+            <img class="faded" src="stressed_mouse.jpg" alt="Nothing">
         </div>
 
         <button id="portofolioButton"> View My Portfolio </button>
@@ -125,7 +131,6 @@
         <div class="card" id="portfolio" hidden>
             <h2> My Projects: </h2>
             <p> Coming Soon! Under Construction </p>
-            <img src="stressed_pingu.jpg" alt="Nothing">
         </div>
 
         <script>
