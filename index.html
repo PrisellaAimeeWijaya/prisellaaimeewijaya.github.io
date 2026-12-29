@@ -32,16 +32,50 @@
                 border-radius: 5px;
                 cursor: pointer;
             }
+            .sidebar {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 150px;
+                height: 100%;
+                background-color: darkblue;
+                padding-top: 30px
+            }
+            .sidebar a {
+                display: block;
+                color: white;
+                padding:12px;
+                text-decoration: none;
+            }
+            .sidebar a:hover {
+                background-color: steelblue;
+            }
+            body {
+                margin-left: 150px;
+            }
+
+            /* on phones, put the links on top instead */
+            @media (max-width: 600px) {
+                .sidebar {
+                    position: static;
+                    width: auto;
+                    height: auto;
+                    padding-top: 0;
+                }
+                body {
+                    margin-left: 0;
+                }
+            }
         </style>
     </head>
 
     <body>
         <h1> Welcome! </h1>
-        <h2> About Me: </h2>
+        <h2 id="about"> About Me: </h2>
         <p> My name is Prisella Aimee Wijaya </p>
         <p> I am a 3rd year Biomedical Engineering Student! </p>
         <div class="card">
-            <h2> My Interests: </h2>
+            <h2 id="Interests"> My Interests: </h2>
             <ul>
                 <li> Biomedical Engineering </li>
                 <li> Programming </li>
@@ -70,4 +104,10 @@
             });
         </script>
     </body>
+
+    <nav class="sidebar">
+        <a href="#about">About Me</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+    </nav>
 </html>
