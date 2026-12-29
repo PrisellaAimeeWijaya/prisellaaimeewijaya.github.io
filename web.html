@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Prisella's Portfolio </title>
+        <style> 
+            body {
+                background-color: lightblue;
+                font-family: Georgia, montserrat, sans-serif;
+                text-align: center;
+                padding : 50px;
+            }
+            h1{
+                color: darkblue;
+            }
+            h2 {
+                color: darkblue;
+                background-color: white;
+            }
+            .card {
+                background-color: white;
+                padding: 20px;
+                margin: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+
+            button {
+                background-color: darkblue;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1> Welcome! </h1>
+        <h2> About Me: </h2>
+        <p> My name is Prisella Aimee Wijaya </p>
+        <p> I am a 3rd year Biomedical Engineering Student! </p>
+        <div class="card">
+            <h2> My Interests: </h2>
+            <ul>
+                <li> Biomedical Engineering </li>
+                <li> Programming </li>
+                <li> Music </li>
+                <li> Traveling </li>
+            </ul>
+        </div>
+        <button id="portofolioButton"> View My Portfolio </button>
+        <div class="card" id="portfolio" hidden>
+            <h2> My Projects: </h2>
+            <p> Coming Soon! Under Construction </p>
+        </div>
+
+        <script>
+            const button = document.getElementById('portofolioButton');
+            const portfolio = document.getElementById('portfolio');
+
+            button.addEventListener('click', () => {
+                portfolio.hidden = !portfolio.hidden;
+
+                if (portfolio.hidden) {
+                    button.textContent = 'View My Portfolio';
+                } else {
+                    button.textContent = 'Close My Portfolio';
+                }
+            });
+        </script>
+    </body>
+</html>
